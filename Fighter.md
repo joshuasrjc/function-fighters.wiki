@@ -1,4 +1,6 @@
 ## Fighter
 Property | Description
 --- | ---
-**id** | Each fighter has an identifying number that is unique to its team. The IDs start at 0, and end at ( game.nFightersPerTeam - 1 ). |
+**id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
+**team** | The team number of the fighter. Teams start at 0.
+**movementThrust** | The maximum amount of force that can be applied to the fighter in one frame.
