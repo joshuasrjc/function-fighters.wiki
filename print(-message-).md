@@ -1,6 +1,6 @@
-#### Examples
-
 Sends a message to everyone on the server.
+
+#### Examples
 
 ```
 print('Hello world!')
