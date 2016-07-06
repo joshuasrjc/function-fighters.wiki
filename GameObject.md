@@ -3,7 +3,7 @@
 | --- |
 | [Fighter](Fighter) \| [Bullet](bullet) | 
 ***
-Property | Description
+Properties | Descriptions
 --- | --- | ---
 **radius** | The radius of the circle used for collisions.
 **position** | A 2D vector with an x and a y component. The center of the object within the game world.
