@@ -9,4 +9,4 @@
 * [Vector2](Vector2)
 
 #### Functions
-* [print](print)
+* [print](print( message ))
