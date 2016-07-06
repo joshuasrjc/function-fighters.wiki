@@ -8,8 +8,6 @@ for i = 1, 5 do
 end
 
 function update(game, self)
-    ...
-    ...
-    ...
+
 end
 ```
