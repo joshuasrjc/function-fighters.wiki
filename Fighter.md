@@ -1,4 +1,17 @@
 ## Fighter
+Fighter has all the properties of GameObject in addition to those listed below.
+***
+
+| Parent |
+| --- |
+| [GameObject](GameObject) |
+***
+
+| Children |
+| --- |
+| [Self](Self) |
+***
+
 Property | Description
 ---: | ---
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
