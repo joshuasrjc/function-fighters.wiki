@@ -3,7 +3,7 @@ function fighters() is an artificial intelligence game that plays itself. Two or
 
 > function update(game, self)
 
->     self.moveForward()
+> \ \ \ \ self.moveForward()
 
 > end
 
