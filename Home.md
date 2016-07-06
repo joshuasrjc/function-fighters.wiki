@@ -3,4 +3,4 @@ function fighters() is an artificial intelligence game that plays itself. Two or
 
 | Objects |
 | --- |
-| [Game](Game) \| [GameObject](GameObject) \| [Fighter](Fighter) \| [Self](Self) \| [Ally](Ally) \| [Bullet](Bullet) \| [Vector2](Vector2) \|
+| [Game](Game) \| [GameObject](GameObject) \| [Fighter](Fighter) \| [Self](Self) \| [Ally](Ally) \| [Bullet](Bullet) \| [Vector2](Vector2) |
