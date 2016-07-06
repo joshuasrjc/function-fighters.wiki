@@ -1,7 +1,7 @@
 ## GameObject
 | Children |
 | --- |
-| [Fighter](www.google.com), Bullet | 
+| [Fighter](Fighter), Bullet | 
 ***
 Property | Description | Default
 --- | --- | ---
