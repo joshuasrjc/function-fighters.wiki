@@ -6,7 +6,7 @@ Self has all the properties of Fighter.
 | [Fighter](Fighter) |
 ***
 
-If the argument of a function is left blank ( ie self.moveForward() ), the default is used.
+If the argument of a function is left blank *( ie self.moveForward() )*, the default is used.
 
 Functions | Description | Defaults
 --- | --- | ---
