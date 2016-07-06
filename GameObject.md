@@ -1,7 +1,7 @@
 ## GameObject
 | Children |
 | --- |
-| [Fighter](Fighter) \| [Bullet](bullet) | 
+| [Fighter](Fighter)  \|  [Bullet](bullet) | 
 ***
 Properties | Descriptions
 --- | --- | ---
