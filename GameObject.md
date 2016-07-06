@@ -2,7 +2,6 @@
 #### Children
 Fighter, Bullet
 ***
-
 Property | Description | Default
 --- | --- | ---
 **radius** | The radius of the circle used for collisions. | 16
