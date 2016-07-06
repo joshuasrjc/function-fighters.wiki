@@ -1,4 +1,3 @@
-## Fighter
 Fighter has all the properties of GameObject in addition to those listed below.
 ***
 
