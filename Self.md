@@ -1,4 +1,4 @@
-Self has all the properties of Fighter.
+Self has all the properties of Fighter and GameObject.
 ***
 
 | Parent |
