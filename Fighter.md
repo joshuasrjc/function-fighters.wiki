@@ -6,7 +6,7 @@ Fighter has all the properties of GameObject, in addition to those listed below.
 | [GameObject](GameObject) | [Self](Self) |
 ***
 
-Property | Description
+Properties | Descriptions
 :---: | ---
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
 **team** | The team number of the fighter. Teams start at 0.
