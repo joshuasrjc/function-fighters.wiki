@@ -1,7 +1,7 @@
 #### Objects
 * [Game](Game)
 * [GameObject](GameObject)
-* [Fighter](Fighter)
+* + [Fighter](Fighter)
 * [Self](Self)
 * [Ally](Ally)
 * [Bullet](Bullet)
