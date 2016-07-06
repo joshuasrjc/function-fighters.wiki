@@ -1,4 +1,3 @@
-## GameObject
 | Children |
 | --- |
 | [Fighter](Fighter) \| [Bullet](bullet) | 
