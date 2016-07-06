@@ -15,4 +15,4 @@ end
 
 | Functions |
 | --- |
-| [print](print) |
+| [print( message )](print( message )) |
