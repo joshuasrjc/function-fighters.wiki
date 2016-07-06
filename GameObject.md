@@ -1,5 +1,6 @@
 ## GameObject
-#### Children
+Children
+---
 Fighter, Bullet
 ***
 Property | Description | Default
