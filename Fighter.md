@@ -3,7 +3,7 @@ Fighter has all the properties of GameObject, in addition to those listed below.
 
 | Parent | Children |
 | --- | --- |
-| [GameObject](GameObject) | [Self](Self) \| [Ally](Ally) |
+| [GameObject](GameObject) | [Self](Self)  \|  [Ally](Ally) |
 ***
 
 Properties | Descriptions
