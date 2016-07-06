@@ -1,4 +1,4 @@
-[Home]
+[Home](Home)
 #### Objects
 * [Game](Game)
 * [GameObject](GameObject)
