@@ -1,5 +1,7 @@
 #### Examples
 
+Sends a message to everyone on the server.
+
 ```
 print('Hello world!')
 
