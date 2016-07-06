@@ -5,7 +5,7 @@
 ***
 Property | Description | Default
 --- | --- | ---
-**radius** | The radius of the circle used for collisions. | 16
+**object.radius** | The radius of the circle used for collisions. | 16
 **position** | A 2D vector with an x and a y component. The center of the object within the game world.
 **velocity** | A 2D vector with an x and a y component. Each object moves its velocity every frame.
 **rotation** | The rotation of the object in radians.
