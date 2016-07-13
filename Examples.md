@@ -1,1 +1,1 @@
-There are currently not any examples yet!
+There are not any examples yet!
