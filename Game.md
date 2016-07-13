@@ -9,7 +9,7 @@ Properties | Descriptions
 **time** | The number of frames that have passed since game start.
 ***
 
-__________Functions__________ | Descriptions
+____________Functions____________ | Descriptions
 --- | ---
 **getDistanceTo( gameObject )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y )** | Returns the distance between the local fighter and the given position or object.
 **getDirectionTo( gameObject )<br>getDirectionTo( vector2 )<br>getDirectionTo( x , y )** | Returns the angle from the local fighter to the given position or object. The angle is in radians, and between -π and π.
