@@ -5,3 +5,26 @@ Properties | Descriptions
 **left** | The left boundary of the game world.
 **right** | The right boundary of the game world.
 **nTeams** | The number of teams at the beginning of the game.
+**nFightersPerTeam** | 
+**time** | The number of frames that have passed since game start.
+***
+
+Functions | Descriptions
+--- | ---
+**getDistanceTo( gameObject )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y ) | Returns the distance between the local fighter and the given position or object.
+**getDirectionTo( gameObject )<br>getDirectionTo( vector2 )<br>getDirectionTo( x , y ) | Returns the angle from the local fighter to the given position or object. The angle is in radians, and between -π and π.
+**getFighters()** | 
+**getAllies()** | 
+**getEnemies()** | 
+**findClosestFighter()** | 
+**findClosestAlly()** | 
+**findClosestEnemy()** | 
+**findFarthestFighter()** | 
+**findFarthestAlly()** | 
+**findFarthestEnemy()** | 
+**findWeakestFighter()** | 
+**findWeakestAlly()** | 
+**findWeakestEnemy()** | 
+**findStrongestFighter()** | 
+**findStrongestAlly()** | 
+**findStrongestEnemy()** | 
