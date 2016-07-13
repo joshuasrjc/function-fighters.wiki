@@ -1,0 +1,1 @@
+The update function is called once per frame on each fighter's script. 
