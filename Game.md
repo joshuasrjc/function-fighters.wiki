@@ -1,5 +1,5 @@
 ____Properties____ | Descriptions
---- | ---
+:---: | ---
 **top** | The top boundary of the game world.
 **bottom** | The bottom boundary of the game world.
 **left** | The left boundary of the game world.
@@ -10,7 +10,7 @@ ____Properties____ | Descriptions
 ***
 
     Functions     | Descriptions
---- | ---
+:---: | ---
 **getDistanceTo( gameObject )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y )** | Returns the distance between the local fighter and the given position or object.
 **getDirectionTo( gameObject )<br>getDirectionTo( vector2 )<br>getDirectionTo( x , y )** | Returns the angle from the local fighter to the given position or object. The angle is in radians, and between -π and π.
 **getFighters()** | 
