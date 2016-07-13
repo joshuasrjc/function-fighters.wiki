@@ -5,7 +5,7 @@ Properties | Descriptions
 **left** | The left boundary of the game world.
 **right** | The right boundary of the game world.
 **nTeams** | The number of teams at the beginning of the game.
-**nFightersPerTeam** | 
+**nFightersPerTeam** | The number of fighters per team at the beginning of the game.
 **time** | The number of frames that have passed since game start.
 ***
 
