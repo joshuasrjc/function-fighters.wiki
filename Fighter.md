@@ -25,8 +25,8 @@ Self Functions | Descriptions
 **moveRight( speed )** | 
 **turnLeft( speed )** | 
 **turnRight( speed )** | 
-**turnToward( gameObject )**<br>**turnToward( Vector2 )**<br>**turnToward( x, y )** | 
-**moveToward( gameObject , speed )**<br>**turnToward( Vector2 , speed )**<br>**turnToward( x , y , speed )** | 
+**turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | 
+**moveToward( gameObject , speed )**<br>**turnToward( vector2 , speed )**<br>**turnToward( x , y , speed )** | 
 ***
 
 Ally Functions | Descriptions
