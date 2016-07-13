@@ -25,9 +25,9 @@ Functions | Descriptions
 **findFarthestAlly()** | Returns the farthest fighter that is on the same team as the local fighter. If no allies are alive, returns nil.
 **findFarthestEnemy()** | Returns the farthest fighter that is on a different team than the local fighter. If no enemies are alive, returns nil.
 **findWeakestFighter()** | Returns the fighter with the lowest health that is not the local fighter. If no other fighters are alive, returns nil.
-**findWeakestAlly()** | Returns the fighter with the lowest health that is on the same team as the local fighter.
-**findWeakestEnemy()** | Returns the fight
-**findStrongestFighter()** | 
-**findStrongestAlly()** | 
-**findStrongestEnemy()** | 
+**findWeakestAlly()** | Returns the fighter with the lowest health that is on the same team as the local fighter. If no allies are alive, returns nil.
+**findWeakestEnemy()** | Returns the fighter with the lowest health that is on a different team than the local fighter. If no enemies are alive, returns nil.
+**findStrongestFighter()** | Returns the fighter with the highest health that is not the local fighter. If no other fighters are alive, returns nil.
+**findStrongestAlly()** | Returns the fighter with the highest health that is on the same team as the local fighter. If no allies are alive, returns nil.
+**findStrongestEnemy()** | Returns the fighter with the highest health that is on a different team than the local fighter. If no enemies are alive, returns nil.
 —————————————— | 
