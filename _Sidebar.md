@@ -1,9 +1,6 @@
-[Home](Home)
-
-[Rules](Rules)
-
+[Home](Home)<br>
+[Rules](Rules)<br>
 [Examples](Examples)
-
 #### Objects
 * [Game](Game)
 * [GameObject](GameObject)
