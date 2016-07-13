@@ -26,3 +26,7 @@ Self Functions | Descriptions
 **turnLeft( speed )** | 
 **turnRight( speed )** | 
 **turnToward( Fighter )**<br>**turnToward( Vector2 )**<br>**turnToward( x, y )** | 
+***
+
+Ally Functions | Descriptions
+:---: | ---
