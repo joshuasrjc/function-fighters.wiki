@@ -2,6 +2,8 @@
 | --- |
 | [Fighter](Fighter) \| [Bullet](bullet) | 
 ***
+
+All properties are read-only. Any changes made to them will only appear in that local instance of the script.
 Properties | Descriptions
 --- | --- | ---
 **radius** | The radius of the circle used for collisions.
