@@ -25,4 +25,4 @@ Self Functions | Descriptions
 **moveRight( speed )** | 
 **turnLeft( speed )** | 
 **turnRight( speed )** | 
-**turnToward( Fighter )** **turnToward( Vector2 )** **turnToward( x, y )** | 
+**turnToward( Fighter )**<br>**turnToward( Vector2 )**<br>**turnToward( x, y )** | 
