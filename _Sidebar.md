@@ -3,8 +3,6 @@
 * [Game](Game)
 * [GameObject](GameObject)
  * [Fighter](Fighter)
-    - [Self](Self)
-    - [Ally](Ally)
  * [Bullet](Bullet)
 * [Vector2](Vector2)
 
