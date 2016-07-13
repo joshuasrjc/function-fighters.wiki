@@ -1,7 +1,7 @@
 Sends a message to everyone on the server.
 
-#### Examples
-
+### Examples
+***
 Prints Hello world! and then the numbers 1 through 5.
 ```
 print('Hello world!')
