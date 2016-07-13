@@ -1,4 +1,4 @@
-[Home](Home)<br>
+[**Home**](Home)<br>
 [Rules](Rules)<br>
 [Examples](Examples)
 #### Objects
