@@ -1,4 +1,4 @@
-____Properties____ | Descriptions
+Properties | Descriptions
 :---: | ---
 **top** | The top boundary of the game world.
 **bottom** | The bottom boundary of the game world.
