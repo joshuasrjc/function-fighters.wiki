@@ -11,7 +11,7 @@ Properties | Descriptions
 
 Functions | Descriptions
 --- | ---
-**getDistanceTo( obj )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y )** | Returns the distance between the local fighter and the given position or object.
+**getDistanceTo( gameObject )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y )** | Returns the distance between the local fighter and the given position or object.
 **getDirectionTo( gameObject )<br>getDirectionTo( vector2 )<br>getDirectionTo( x , y )** | Returns the angle from the local fighter to the given position or object. The angle is in radians, and between -π and π.
 **getFighters()** | 
 **getAllies()** | 
