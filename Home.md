@@ -11,7 +11,7 @@ end
 
 | Objects |
 | --- |
-| [Game](Game) \| [GameObject](GameObject) \| [Fighter](Fighter) \| [Self](Self) \| [Ally](Ally) \| [Bullet](Bullet) \| [Vector2](Vector2) |
+| [Game](Game) \| [GameObject](GameObject) \| [Fighter](Fighter) \| [Bullet](Bullet) \| [Vector2](Vector2) |
 
 | Functions |
 | --- |
