@@ -15,3 +15,16 @@ Properties | Descriptions
 **bulletDamage** | 
 **movementThrust** | The maximum amount of force that can be applied to the fighter in one frame.
 **turningThrust** | The maximum amount of torque that can be applied to the fighter in one frame.
+***
+
+Self Functions | Descriptions
+:---: | ---
+**moveForward( speed )** | 
+**moveBackward( speed )** | 
+**moveLeft( speed )** | 
+**moveRight( speed )** | 
+**turnLeft( speed )** | 
+**turnRight( speed )** | 
+**turnToward( Fighter )**
+**turnToward( Vector2 )**
+**turnToward( x, y )** | 
