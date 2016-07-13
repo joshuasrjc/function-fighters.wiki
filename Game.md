@@ -15,18 +15,18 @@ Functions | Descriptions
 :---: | ---
 **getDistanceTo( gameObject )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y )** | Returns the distance between the local fighter and the given object or position.
 **getDirectionTo( gameObject )<br>getDirectionTo( vector2 )<br>getDirectionTo( x , y )** | Returns the angle from the local fighter to the given object or position. The angle is in radians, and between -π and π.
-**getFighters()** | 
-**getAllies()** | 
-**getEnemies()** | 
-**findClosestFighter()** | 
-**findClosestAlly()** | 
-**findClosestEnemy()** | 
-**findFarthestFighter()** | 
-**findFarthestAlly()** | 
-**findFarthestEnemy()** | 
-**findWeakestFighter()** | 
-**findWeakestAlly()** | 
-**findWeakestEnemy()** | 
+**getFighters()** | Returns an array of all other fighters that are still alive. If no other fighters are alive, returns an empty array. The array does not contain the local fighter.
+**getAllies()** | Returns an array of fighters that are still alive, and on the same team as the local fighter. If no allies are alive, returns an empty array. The array does not contain the local fighter.
+**getEnemies()** | Returns an array of enemies that are still alive, and on a different team than the local fighter. If no enemies are alive, returns an empty array.
+**findClosestFighter()** | Returns the fighter that is closest to the local fighter. If no other fighters are alive, returns nil.
+**findClosestAlly()** | Returns the closest fighter that is on the same team as the local fighter. If no allies are alive, returns nil.
+**findClosestEnemy()** | Returns the closest fighter that is on a different team than the local fighter. If no enemies are alive, returns nil.
+**findFarthestFighter()** | Returns the fighter that is farthest from the local fighter. If no other fighters are alive, returns nil.
+**findFarthestAlly()** | Returns the farthest fighter that is on the same team as the local fighter. If no allies are alive, returns nil.
+**findFarthestEnemy()** | Returns the farthest fighter that is on a different team than the local fighter. If no enemies are alive, returns nil.
+**findWeakestFighter()** | Returns the fighter with the lowest health that is not the local fighter. If no other fighters are alive, returns nil.
+**findWeakestAlly()** | Returns the fighter with the lowest health that is on the same team as the local fighter.
+**findWeakestEnemy()** | Returns the fight
 **findStrongestFighter()** | 
 **findStrongestAlly()** | 
 **findStrongestEnemy()** | 
