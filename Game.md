@@ -28,4 +28,4 @@ Functions | Descriptions
 **findStrongestFighter()** | 
 **findStrongestAlly()** | 
 **findStrongestEnemy()** | 
-————————————— | 
+—————————————— | 
