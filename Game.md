@@ -1,3 +1,5 @@
+All properties are read-only. Any changes made to them will only appear in that local instance of the script.
+
 Properties | Descriptions
 :---: | ---
 **top** | The top boundary of the game world.
