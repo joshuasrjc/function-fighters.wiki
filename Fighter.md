@@ -7,6 +7,7 @@ Fighter has all the properties of [GameObject](GameObject), in addition to those
 ***
 
 All properties are read-only. Any changes made to them will only appear in that local instance of the script.
+
 Properties | Descriptions
 :---: | ---
 **team** | The team number of the fighter. Teams start at 0.
