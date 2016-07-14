@@ -25,6 +25,7 @@ The game is played in cycles. By default, there are 50 cycles per second, but th
 1. Script Step
  * For each fighter:
  * Acceleration and turning are each set to 0.
+ * Cooldown is decreased by 1.
  * The function update(game, self) is called.
  * The magnitude of acceleration is capped at 1, then multiplied by the fighter's thrust.
  * The magnitude of turning is capped at 1, then multiplied by the fighter's turnSpeed.
