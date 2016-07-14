@@ -4,11 +4,17 @@ Each team has a script. A different instance of that script is run on each of th
 ## Game Start
 At the beginning of the game, each team is given four fighters. Each of those fighters is given an ID ranging from 0 to 3. The fighters are placed in their starting positions, and a new instance of each team's script is created for each fighter.
 
+## Movement
+Each movement function of a fighter will add to that fighter's acceleration, each time it is called. At the end 
+
 ## Cycles
 The game is played in cycles. By default, there are 50 cycles per second, but this may vary. Because of this, you should base any timing elements in your script on cycles, rather than real time. Here's a breakdown of what happens each cycle:
 
 1. Script Step
- * The function update(game, self) is called in each fighter's script.
+ * Each fighter:
+ * The function update(game, self) is called.
+ * The magnitude of acceleration is capped at 1, then multiplied by the fighter's thrust.
+ * The magnitude of turning is capped at 1, then multiplied by the fighter's turnSpeed.
 2. Bullet Collisions Step
  * Any bullets that would move into an enemy fighter in this cycle's movement step deal damage to that fighter, and are destroyed.
 3. Movement Step
