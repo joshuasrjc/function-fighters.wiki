@@ -12,6 +12,11 @@ Before each update is called, the acceleration and turning are each set to 0. Th
 
 The magnitude of both acceleration and turning should be between 0 and 1 by the end of each update function, with 0 representing no movement or turning, and 1 representing thrust or turnSpeed.
 
+## Combat
+Each fighter starts with an amount of health equal to its maxHealth. Whenever a fighter is hit by a bullet, that fighter's health is decreased by the bullet's damage. When a fighter reaches 0 health, the fighter is destroyed.
+
+Fighters can shoot bullets once every few frames. When a fighter shoots, its cooldown is set to equal its shootCooldown. Cooldown will decrease by 1 every frame, until it reaches zero. A fighter cannot shoot while its cooldown is greater than zero.
+
 ## Cycles
 The game is played in cycles. By default, there are 50 cycles per second, but this may vary. Because of this, you should base any timing elements in your script on cycles, rather than real time. Here's a breakdown of what happens each cycle:
 
