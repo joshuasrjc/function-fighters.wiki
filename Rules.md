@@ -22,5 +22,7 @@ The game is played in cycles. By default, there are 50 cycles per second, but th
  * Acceleration is added to velocity.
  * Velocity is capped at maxSpeed.
  * Velocity is added to position.
+ * Velocity is multiplied by (1 - friction)
+ * Turning is added to rotation.
 4. Collisions Step
- * Each colliding object checks whether it moved into any other colliding objects. If it did, they both bounce off eachother. [Elastic Collisions](https://en.wikipedia.org/wiki/Elastic_collision) are used for this step.
+ * Each colliding object checks whether it moved into another colliding object. If it did, they both bounce off each other. [Elastic Collisions](https://en.wikipedia.org/wiki/Elastic_collision) are used for this step.
