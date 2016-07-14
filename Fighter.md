@@ -15,8 +15,8 @@ Properties | Descriptions
 **health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed.
 **bulletSpeed** | The initial speed of bullets shot by this fighter.
 **bulletDamage** | The damage of bullets shot by this fighter.
-**movementThrust** | The maximum amount of force that can be applied to the fighter in one frame.
-**turningThrust** | The maximum amount of torque that can be applied to the fighter in one frame.
+**thrust** | The amount this fighter can accelerate in one frame.
+**turnSpeed** | The amount this fighter can turn in one frame.
 ***
 
 Self Functions | Descriptions
