@@ -12,9 +12,9 @@ Properties | Descriptions
 :---: | ---
 **team** | The team number of the fighter. Teams start at 0.
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
-**health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed.
-**bulletSpeed** | The initial speed of bullets shot by this fighter.
-**bulletDamage** | The damage of bullets shot by this fighter.
+**health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed. [See Rules](Rules#combat)
+**bulletSpeed** | The initial speed of bullets shot by this fighter. [See Rules](Rules#combat)
+**bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
 **thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement-and-turning)
 **turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement-and-turning)
 ***
