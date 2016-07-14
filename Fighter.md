@@ -12,7 +12,7 @@ Properties | Descriptions
 :---: | ---
 **team** | The team number of the fighter. Teams start at 0.
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
-**health** | 
+**health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed.
 **bulletSpeed** | 
 **bulletDamage** | 
 **movementThrust** | The maximum amount of force that can be applied to the fighter in one frame.
