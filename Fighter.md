@@ -15,7 +15,7 @@ Properties | Descriptions
 **health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed.
 **bulletSpeed** | The initial speed of bullets shot by this fighter.
 **bulletDamage** | The damage of bullets shot by this fighter.
-**thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#Movement)
+**thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement-and-turning)
 **turnSpeed** | The amount this fighter can turn in one frame.
 ***
 
