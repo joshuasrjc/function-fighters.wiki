@@ -16,7 +16,7 @@ Properties | Descriptions
 **bulletSpeed** | The initial speed of bullets shot by this fighter.
 **bulletDamage** | The damage of bullets shot by this fighter.
 **thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement-and-turning)
-**turnSpeed** | The amount this fighter can turn in one frame.
+**turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement-and-turning)
 ***
 
 Self Functions | Descriptions
