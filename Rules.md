@@ -11,7 +11,7 @@ Each movement function of a fighter will add to that fighter's acceleration, eac
 The game is played in cycles. By default, there are 50 cycles per second, but this may vary. Because of this, you should base any timing elements in your script on cycles, rather than real time. Here's a breakdown of what happens each cycle:
 
 1. Script Step
- * Each fighter:
+ * For each fighter:
  * The function update(game, self) is called.
  * The magnitude of acceleration is capped at 1, then multiplied by the fighter's thrust.
  * The magnitude of turning is capped at 1, then multiplied by the fighter's turnSpeed.
