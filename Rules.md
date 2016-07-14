@@ -2,7 +2,7 @@
 Each team has a script. A different instance of that script is run on each of the team's fighters. Scripts will need to contain the function update(game, self) in order to run. [Click here](Examples) for some example scripts. Any code outside of the update function is run at game start.
 
 ## Game Space
-Each game is played in a flat, 2D space. Each point in the space has an x and a y coordinate. The x-axis is horizontal, and grows to the right. The y-axis is vertical, and grows downward. The origin, point (0, 0), is in the center of the space. Each object in the space has a position coordinate, which represents the center on that object within the space.
+Each game is played in a flat, 2D space. Each point in the space has an x and a y coordinate. The x-axis is horizontal, and grows to the right. The y-axis is vertical, and grows downward. The origin, point (0, 0), is in the center of the space. Each object has a position coordinate, which represents the center on that object within the space.
 
 ## Game Start
 At the beginning of the game, each team is given four fighters. Each of those fighters is given an ID ranging from 0 to 3. The fighters are placed in their starting positions, and a new instance of each team's script is created for each fighter.
