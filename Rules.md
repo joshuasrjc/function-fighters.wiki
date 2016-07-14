@@ -7,7 +7,7 @@ Each game is played in a flat, 2D space. Each point in the space has an x and a 
 ## Game Start
 At the beginning of the game, each team is given four fighters. Each of those fighters is given an ID ranging from 0 to 3. The fighters are placed in their starting positions, and a new instance of each team's script is created for each fighter.
 
-## Movement
+# Movement
 Before each update is called, the acceleration and turning are each set to 0. Then, each movement functions adds to the fighters acceleration, and each turning function adds to its turning.
 
 The magnitude of both acceleration and turning should be between 0 and 1 by the end of each update function, with 0 representing no movement or turning, and 1 representing thrust or turnSpeed.
