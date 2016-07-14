@@ -15,7 +15,7 @@ The game is played in cycles. By default, there are 50 cycles per second, but th
  * The function update(game, self) is called.
  * The magnitude of acceleration is capped at 1, then multiplied by the fighter's thrust.
  * The magnitude of turning is capped at 1, then multiplied by the fighter's turnSpeed.
-2. Bullet Collisions Step
+2. Bullet Step
  * Any bullets that would move into an enemy fighter in this cycle's movement step deal damage to that fighter, and are destroyed.
 3. Movement Step
  * For each object:
