@@ -7,7 +7,14 @@ At the beginning of the game, each team is given four fighters. Each of those fi
 ## Cycles
 The game is played in cycles. By default, there are 50 cycles per second, but this may vary. Because of this, you should base any timing elements in your script on cycles, rather than real time. Here's a breakdown of what happens each cycle:
 
-1. Script Update
-2. Bullet Collisions
-3. Movement Physics
-4. Collisions
+1. Script Step
+ * The function update(game, self) is called in each fighter's script.
+2. Bullet Collisions Step
+ * Any bullets that would move into an enemy fighter in this cycle's movement step deal damage to that fighter, and are destroyed.
+3. Movement Step
+ * For each object:
+ * Acceleration is added to velocity.
+ * Velocity is capped at maxSpeed.
+ * Velocity is added to position.
+4. Collisions Step
+ * Each colliding object checks whether it moved into any other colliding objects. If it did, they both bounce off eachother. [Elastic Collisions](https://en.wikipedia.org/wiki/Elastic_collision) are used for this step.
