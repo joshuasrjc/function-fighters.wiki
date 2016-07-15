@@ -2,7 +2,7 @@ All properties are read-only. Any changes made to them will only appear in that 
 
 Properties | Descriptions | Tested
 :---: | --- | :---:
-**top** | The top boundary of the game world. | [ ]
+**top** | The top boundary of the game world. | - [ ]
 **bottom** | The bottom boundary of the game world. | [ ]
 **left** | The left boundary of the game world. | [ ]
 **right** | The right boundary of the game world. | [ ]
