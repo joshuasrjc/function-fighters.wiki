@@ -13,6 +13,9 @@ Properties | Descriptions
 **team** | The team number of the fighter. Teams start at 0.
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
 **health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed. [See Rules](Rules#combat)
+**maxHealth** | The starting health of the fighter.
+**cooldown** | 
+**shootCooldown | 
 **bulletSpeed** | The initial speed of bullets shot by this fighter. [See Rules](Rules#combat)
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
 **thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement-and-turning)
@@ -25,10 +28,14 @@ Self Functions | Descriptions
 **moveBackward( speed )** | 
 **moveLeft( speed )** | 
 **moveRight( speed )** | 
+**moveToward( gameObject , speed )**<br>**turnToward( vector2 , speed )**<br>**turnToward( x , y , speed )** | 
 **turnLeft( speed )** | 
 **turnRight( speed )** | 
 **turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | 
-**moveToward( gameObject , speed )**<br>**turnToward( vector2 , speed )**<br>**turnToward( x , y , speed )** | 
+**shoot()** | 
+**isFacingFighter()** | 
+**isFacingAlly()** | 
+**isFacingEnemy()** | 
 ***
 
 Ally Functions | Descriptions
