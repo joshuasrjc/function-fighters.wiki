@@ -6,7 +6,7 @@
 All properties are read-only. Any changes made to them will only appear in that local instance of the script.
 
 Properties | Descriptions
---- | --- | ---
+:---: | --- | ---
 **radius** | The radius of the circle used for collisions.
 **position** | A 2D [vector](Vector2). The center of the object within the game world.
 **velocity** | A 2D [vector](Vector2). Each object moves its velocity every frame.
