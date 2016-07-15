@@ -8,7 +8,7 @@ Properties | Descriptions
 **right** | The right boundary of the game world.
 **nTeams** | The number of teams at the beginning of the game.
 **nFightersPerTeam** | The number of fighters per team at the beginning of the game.
-**time** | The number of frames that have passed since game start.
+**time** | The number of frames that have passed since game start. Time starts at 0.
 ***
 
 Functions | Descriptions
