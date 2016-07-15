@@ -23,6 +23,7 @@ Properties | Descriptions
 ***
 
 These functions can only be called by the local fighter.
+
 Self Functions | Descriptions
 :---: | ---
 **moveForward( speed )** | 
