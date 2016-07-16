@@ -1,4 +1,4 @@
-aimer.lua
+### aimer.lua
 ```lua
 function update(game, self)
 
@@ -23,5 +23,34 @@ function update(game, self)
 		self.shoot()
 	end
 	
+end
+```
+### charger.lua
+```lua
+function update(game, self)
+
+	-- Find the weakest enemy --
+	local enemy = game.findWeakestEnemy()
+	if enemy ~= nil then
+	
+		-- Turn toward it --
+		self.turnToward(enemy)
+		
+		-- Get the distance between self and enemy --
+		local distance = game.getDistanceTo(enemy)
+		
+		-- If the distance is above 100, move forward --
+		-- If it's less than 50, move backward --
+		if distance > 100 then
+			self.moveForward()
+		elseif distance < 50 then
+			self.moveBackward()
+		end
+	
+		-- If the fighter is facing and enemy, shoot --
+		if self.isFacingEnemy() then
+			self.shoot()
+		end
+	end
 end
 ```
