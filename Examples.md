@@ -1,4 +1,5 @@
-### aimer.lua
+### straifer.lua
+Strafer locks onto the closest enemy, then moves left and right while shooting.
 ```lua
 function update(game, self)
 
@@ -25,8 +26,8 @@ function update(game, self)
 	
 end
 ```
-***
 ### charger.lua
+Charger locks onto the weakest enemy, then rushes toward it.
 ```lua
 function update(game, self)
 
