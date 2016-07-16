@@ -12,7 +12,7 @@ function update(game, self)
 	-- Move forward slowly --
 	self.moveForward(0.2)
 	
-	-- Find the closest enemy and turn toward if, if one exists --
+	-- Find the closest enemy and turn toward it, if one exists --
 	local enemy = game.findClosestEnemy()
 	if enemy ~= nil then
 		self.turnToward(enemy)
