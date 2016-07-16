@@ -18,7 +18,7 @@ function update(game, self)
 		self.turnToward(enemy)
 	end
 	
-	-- Shoot if the fighter is facing an enemy --
+	-- Shoot, if the fighter is facing an enemy --
 	if self.isFacingEnemy() then
 		self.shoot()
 	end
