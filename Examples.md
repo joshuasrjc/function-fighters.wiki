@@ -25,6 +25,7 @@ function update(game, self)
 	
 end
 ```
+***
 ### charger.lua
 ```lua
 function update(game, self)
