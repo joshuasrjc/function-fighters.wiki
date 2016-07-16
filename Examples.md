@@ -1,1 +1,27 @@
-There are not any examples yet!
+aimer.lua
+```lua
+function update(game, self)
+
+	-- Straife back and forth --
+	if game.time % 100 < 50 then
+		self.moveRight()
+	else
+		self.moveLeft()
+	end
+	
+	-- Move forward slowly --
+	self.moveForward(0.2)
+	
+	-- Find the closest enemy and turn toward if, if one exists --
+	local enemy = game.findClosestEnemy()
+	if enemy ~= nil then
+		self.turnToward(enemy)
+	end
+	
+	-- Shoot if the fighter is facing an enemy --
+	if self.isFacingEnemy() then
+		self.shoot()
+	end
+	
+end
+```
