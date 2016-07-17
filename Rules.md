@@ -9,6 +9,9 @@ The arena has boundaries, the dimensions of which are given by [game.width](Game
 ## Game Start
 At the beginning of the game, each team is given four fighters. Each of those fighters is given an ID ranging from 0 to 3. The fighters are placed in their starting positions, and a new instance of each team's script is created for each fighter.
 
+## Events
+Events are optional functions that can be included in any fighter script. Each event function is called when something happens, such as an enemy shooting, or an ally being destroyed. Each event (with the exception of update) is called in the cycle after the event takes place. The update event is called every cycle during the script step.
+
 ## Physics
 #### Movement
 Before each update is called, the acceleration and turning are each set to 0. Then, each movement functions adds to the fighters acceleration, and each turning function adds to its turning.
