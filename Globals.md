@@ -4,6 +4,7 @@ Objects | Descriptions
 **self**
 
 Functions | Descriptions
+--- | ---
 **print( message )** | 
 
 Events | Descriptions
