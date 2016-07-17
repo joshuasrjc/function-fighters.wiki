@@ -1,4 +1,4 @@
-A 2D vector object that holds an x component and a y component.
+A 2D vector object that holds an x component and a y component. It's primarily used to keep track of a GameObject's position, velocity, and acceleration.
 
 Constructors | Descriptions
 --- | ---
