@@ -9,18 +9,22 @@ The arena has boundaries, the dimensions of which are given by [game.width](Game
 ## Game Start
 At the beginning of the game, each team is given four fighters. Each of those fighters is given an ID ranging from 0 to 3. The fighters are placed in their starting positions, and a new instance of each team's script is created for each fighter.
 
-## Movement and Turning
+## Physics
+#### Movement
 Before each update is called, the acceleration and turning are each set to 0. Then, each movement functions adds to the fighters acceleration, and each turning function adds to its turning.
-
+#### Turning
 The magnitude of both acceleration and turning should be between 0 and 1 by the end of each update function, with 0 representing no movement or turning, and 1 representing thrust or turnSpeed.
+#### Velocity
+Each cycle, during the physics step, each fighter's velocity is set based on the following:
+```
+velocity = (velocity + acceleration) * maxSpeed / (maxSpeed + thrust)
+```
+Where thrust is the maximum thrust of the fighter, not the current thrust in that cycle.
 
 ## Combat
 Each fighter starts with an amount of health equal to its maxHealth. Whenever a fighter is hit by a bullet, that fighter's health is decreased by the bullet's damage. When a fighter reaches 0 health, the fighter is destroyed.
 
 Fighters can shoot bullets once every few frames. When a fighter shoots, a bullet is created traveling in the direction the fighter is facing, with a speed equal to the fighter's shootSpeed. Its cooldown is set to equal its shootCooldown. Cooldown will decrease by 1 every frame, until it reaches zero. A fighter cannot shoot while its cooldown is greater than zero.
-
-## Physics
-#### Velocity
 
 ## Cycles
 The game is played in cycles. By default, there are 50 cycles per second, but this may vary. Because of this, you should base any timing elements in your script on cycles, rather than real time. Here's a breakdown of what happens each cycle:
