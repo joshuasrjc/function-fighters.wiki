@@ -11,7 +11,7 @@ Properties | Descriptions | Tested
 **nTeams** | The number of teams at the beginning of the game.
 **nFightersPerTeam** | The number of fighters per team at the beginning of the game.
 **time** | The number of frames that have passed since game start. Time starts at 0.
-⚊⚊⚊⚊⚊⚊⚊⚊ | 
+⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
 ***
 
 Functions | Descriptions | Tested
@@ -33,4 +33,4 @@ Functions | Descriptions | Tested
 **findStrongestFighter()** | Returns the fighter with the highest health that is not the local fighter. If no other fighters are alive, returns nil.
 **findStrongestAlly()** | Returns the fighter with the highest health that is on the same team as the local fighter. If no allies are alive, returns nil.
 **findStrongestEnemy()** | Returns the fighter with the highest health that is on a different team than the local fighter. If no enemies are alive, returns nil.
-⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
+⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
