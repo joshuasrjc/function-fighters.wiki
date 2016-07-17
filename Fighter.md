@@ -25,13 +25,13 @@ These functions can only be called by the local fighter.
 
 ____________Self_Functions____________ | ____Descriptions____ | ____Defaults____
 :---: | --- | ---
-**moveForward( speed )<br>moveForward()** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement)
-**moveBackward( speed )<br>moveBackward()** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement)
-**moveLeft( speed )<br>moveLeft()** | Accelerates the fighter to the left by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter to the right. [See Rules](Rules#movement)
-**moveRight( speed )<br>moveRight()** | Accelerates the fighter to the right by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter to the left. [See Rules](Rules#movement)
-**moveToward( gameObject , speed )**<br>**moveToward( vector2 , speed )**<br>**moveToward( x , y , speed )<br><br>moveToward( gameObject )**<br>**moveToward( vector2 )**<br>**moveToward( x , y , )** | Accelerates the fighter toward the given object or position by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter away from the target. [See Rules](Rules#movement)
-**turnLeft( speed )** | Rotates the fighter anti-clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the right.
-**turnRight( speed )** | Rotates the fighter clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the left.
+**moveForward( speed )<br>moveForward()** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement) | speed = 1
+**moveBackward( speed )<br>moveBackward()** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement) | speed = 1
+**moveLeft( speed )<br>moveLeft()** | Accelerates the fighter to the left by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter to the right. [See Rules](Rules#movement) | speed = 1
+**moveRight( speed )<br>moveRight()** | Accelerates the fighter to the right by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter to the left. [See Rules](Rules#movement) | speed = 1
+**moveToward( gameObject , speed )**<br>**moveToward( vector2 , speed )**<br>**moveToward( x , y , speed )<br><br>moveToward( gameObject )**<br>**moveToward( vector2 )**<br>**moveToward( x , y , )** | Accelerates the fighter toward the given object or position by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter away from the target. [See Rules](Rules#movement) | speed = 1
+**turnLeft( speed )<br>turnLeft()** | Rotates the fighter anti-clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the right. | speed = 1
+**turnRight( speed )<br>turnRight()** | Rotates the fighter clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the left. | speed = 1
 **turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | Rotates the fighter to face the given object or position.
 **shoot()** | 
 **isFacingFighter()** | 
