@@ -10,7 +10,7 @@ All properties are read-only. Any changes made to them will only appear in that 
 
 Properties | Descriptions | Tested
 :---: | --- | ---
-**team** | The team number of the fighter. Teams start at 0. | No
+**team** | The team number of the fighter. Teams start at 0. | 
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
 **health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed. [See Rules](Rules#combat)
 **maxHealth** | The starting health of the fighter.
