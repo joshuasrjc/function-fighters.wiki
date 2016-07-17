@@ -31,7 +31,7 @@ Self_Functions | Descriptions | Defaults
 **turnLeft( speed )<br>turnLeft()** | Rotates the fighter anti-clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the right. | speed = 1
 **turnRight( speed )<br>turnRight()** | Rotates the fighter clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the left. | speed = 1
 **turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | Rotates the fighter to face the given object or position.
-**shoot()** |
+**shoot()** | Creates a bullet that moves in the direction the fighter is facing, and sets cooldown = shootCooldown. Only works if cooldown is 0.
 **isFacingFighter()** |
 **isFacingAlly()** |
 **isFacingEnemy()** |
