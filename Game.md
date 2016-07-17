@@ -1,7 +1,7 @@
 All properties are read-only. Any changes made to them will only appear in that local instance of the script.
 
-Properties | Descriptions | Tested
-:---: | --- | :---:
+Properties | Descriptions 
+:---: | ---
 **width** | The width of the arena. [See Rules](Rules#arena)
 **height** | The height of the arena. [See Rules](Rules#arena)
 **top** | The top boundary of the arena. [See Rules](Rules#arena)
@@ -14,8 +14,8 @@ Properties | Descriptions | Tested
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
 ***
 
-Functions | Descriptions | Tested
-:---: | --- | :---:
+Functions | Descriptions
+:---: | ---
 **getDistanceTo( gameObject )<br>getDistanceTo( vector2 )<br>getDistanceTo( x , y )** | Returns the distance between the local fighter and the given object or position.
 **getDirectionTo( gameObject )<br>getDirectionTo( vector2 )<br>getDirectionTo( x , y )** | Returns the angle from the local fighter to the given object or position. The angle is in radians, and between -π and π.
 **getFighters()** | Returns an array of all other fighters that are still alive. If no other fighters are alive, returns an empty array. The array does not contain the local fighter.
