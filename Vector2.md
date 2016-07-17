@@ -1,4 +1,4 @@
-A 2D vector class that holds an x component and a y component.
+A 2D vector object that holds an x component and a y component.
 
 Constructors | Descriptions
 --- | ---
