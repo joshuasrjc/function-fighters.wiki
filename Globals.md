@@ -5,7 +5,7 @@ Objects | Descriptions
 
 Functions | Descriptions
 --- | ---
-**print( message )** | 
+**print( message )** | Sends a message
 
 Events | Descriptions
 --- | ---
