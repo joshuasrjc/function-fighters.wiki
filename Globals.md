@@ -1,7 +1,7 @@
 Objects | Descriptions
 --- | ---
 **game** | 
-**self**
+**self** | 
 
 Functions | Descriptions
 --- | ---
