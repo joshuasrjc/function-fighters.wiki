@@ -35,7 +35,7 @@ Self_Functions | Descriptions | Defaults
 **isFacingFighter()** |
 **isFacingAlly()** |
 **isFacingEnemy()** |
-⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
+⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
 
 Ally Functions | Descriptions
 :---: | ---
