@@ -1,10 +1,8 @@
 Fighter has all the properties of [GameObject](GameObject), in addition to those listed below.
-***
 
 | Parent |
 | --- |
 | [GameObject](GameObject) |
-***
 
 All properties are read-only. Any changes made to them will only appear in that local instance of the script.
 
@@ -19,7 +17,6 @@ Properties | Descriptions
 **bulletSpeed** | The initial speed of bullets shot by this fighter. [See Rules](Rules#combat)
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
 **turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement-and-turning)
-***
 
 These functions can only be called by the local fighter.
 
@@ -37,7 +34,6 @@ ____________Self_Functions____________ | ____Descriptions____ | \_Defaults\_
 **isFacingFighter()** | 
 **isFacingAlly()** | 
 **isFacingEnemy()** | 
-***
 
 Ally Functions | Descriptions
 :---: | ---
