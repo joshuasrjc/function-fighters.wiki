@@ -1,7 +1,7 @@
 ### straifer.lua
 Strafer locks onto the closest enemy, then moves left and right while shooting.
 ```lua
-function update(game, self)
+function update()
 
 	-- Straife back and forth --
 	if game.time % 100 < 50 then
@@ -29,7 +29,7 @@ end
 ### charger.lua
 Charger locks onto the weakest enemy, then rushes toward it.
 ```lua
-function update(game, self)
+function update()
 
 	-- Find the weakest enemy --
 	local enemy = game.findWeakestEnemy()
