@@ -5,7 +5,7 @@
 
 All properties are read-only. Any changes made to them will only appear in that local instance of the script.
 
-____Properties____ | ____Descriptions____
+Properties | Descriptions
 :---: | --- | ---
 **radius** | The radius of the circle used for collisions.
 **position** | A 2D [vector](Vector2). The center of the object within the game world.
@@ -16,8 +16,9 @@ ____Properties____ | ____Descriptions____
 **rotationalVelocity** | Each object turns its rotationalVelocity every frame.
 **mass** | The mass of the object. Equal to the surface area of its circle: π r ²
 **uid** | A unique identification number.
+⚊⚊⚊⚊⚊⚊⚊⚊ | ⚊⚊⚊⚊⚊⚊⚊⚊
 
-____Operations____ | ____Descriptions____
+Operations | Descriptions
 --- | ---
 obj1 == obj2 | Compares the uids of the two objects. Returns true if they are the same, otherwise returns false.
 ⚊⚊⚊⚊⚊⚊⚊⚊ | ⚊⚊⚊⚊⚊⚊⚊⚊
