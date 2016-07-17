@@ -20,4 +20,4 @@ ____Properties____ | ____Descriptions____
 ____Operations____ | ____Descriptions____
 --- | ---
 obj1 == obj2 | Compares the uids of the two objects. Returns true if they are the same, otherwise returns false.
-████████████ | ███████████
+⚊⚊⚊⚊⚊ | ███████████
