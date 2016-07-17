@@ -1,5 +1,5 @@
 ## Scripts
-Each team has a script. A different instance of that script is run on each of the team's fighters. Scripts will need to contain the function update(game, self) in order to run. [Click here](Examples) for some example scripts. Any code outside of the update function is run at game start.
+Each team has a script. A different instance of that script is run on each of the team's fighters. [Click here](Examples) for some example scripts. Any code outside of the update function is run at game start.
 
 ## Arena
 Each game is played in a flat, 2D plane. Each point in the plane has an x and a y coordinate. The x-axis is horizontal, and grows to the right. The y-axis is vertical, and grows downward. The origin, point (0, 0), is in the center of the plane. Each object has a position coordinate, which represents the center on that object within the arena.
