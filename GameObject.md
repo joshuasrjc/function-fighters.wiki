@@ -18,4 +18,5 @@ Properties | Descriptions
 **uid** | A unique identification number.
 
 Operations | Descriptions
+--- | ---
 object == object | Compares the uids of the two objects. Returns true if they are the same, otherwise returns false.
