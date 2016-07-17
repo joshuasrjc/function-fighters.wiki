@@ -21,7 +21,7 @@ Properties | Descriptions
 <br>
 These functions can only be called by the local fighter.
 
-Self_Functions | Descriptions | \_Defaults\_
+Self_Functions | Descriptions | Defaults
 :---: | --- | ---
 **moveForward( speed )<br>moveForward()** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement) | speed = 1
 **moveBackward( speed )<br>moveBackward()** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement) | speed = 1
@@ -31,10 +31,10 @@ Self_Functions | Descriptions | \_Defaults\_
 **turnLeft( speed )<br>turnLeft()** | Rotates the fighter anti-clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the right. | speed = 1
 **turnRight( speed )<br>turnRight()** | Rotates the fighter clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the left. | speed = 1
 **turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | Rotates the fighter to face the given object or position.
-**shoot()** | 
-**isFacingFighter()** | 
-**isFacingAlly()** | 
-**isFacingEnemy()** | 
+**shoot()** |
+**isFacingFighter()** |
+**isFacingAlly()** |
+**isFacingEnemy()** |
 
 Ally Functions | Descriptions
 :---: | ---
