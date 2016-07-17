@@ -19,7 +19,8 @@ Each fighter starts with an amount of health equal to its maxHealth. Whenever a 
 
 Fighters can shoot bullets once every few frames. When a fighter shoots, a bullet is created traveling in the direction the fighter is facing, with a speed equal to the fighter's shootSpeed. Its cooldown is set to equal its shootCooldown. Cooldown will decrease by 1 every frame, until it reaches zero. A fighter cannot shoot while its cooldown is greater than zero.
 
-
+## Physics
+#### Velocity
 
 ## Cycles
 The game is played in cycles. By default, there are 50 cycles per second, but this may vary. Because of this, you should base any timing elements in your script on cycles, rather than real time. Here's a breakdown of what happens each cycle:
@@ -28,17 +29,14 @@ The game is played in cycles. By default, there are 50 cycles per second, but th
  * For each fighter:
  * Acceleration and turning are each set to 0.
  * Cooldown is decreased by 1.
- * The function update(game, self) is called.
- * The magnitude of acceleration is capped at 1, then multiplied by the fighter's thrust.
- * The magnitude of turning is capped at 1, then multiplied by the fighter's turnSpeed.
-2. Bullet Step
- * Any bullets that would move into an enemy fighter in this cycle's movement step deal damage to that fighter, and are destroyed.
-3. Movement Step
- * For each object:
- * Acceleration is added to velocity.
- * Velocity is capped at maxSpeed.
- * Velocity is added to position.
- * Velocity is multiplied by (1 - friction)
- * Turning is added to rotation.
-4. Collision Step
- * Each colliding object checks whether it moved into another colliding object. If it did, they both bounce off each other, and their velocities are each multiplied by their elasticity. [Elastic Collisions](https://en.wikipedia.org/wiki/Elastic_collision) are used for this step.
+ * Events from the previous cycle are called in the order that they occurred.
+ * The update() event is called.
+ * The magnitude of acceleration and turning are each capped at 1, then multiplied by thrust and turnSpeed respectively.
+2. Physics Step
+ * Velocities are calculated.
+3. Collision Calculation
+ * The collision point for each object is calculated.
+4. Collision Move
+ * Objects move to their collision points.
+5. Move Step
+ * Each object moves by its velocity, and rotates by its turning.
