@@ -1,6 +1,7 @@
 [**Home**](Home)<br>
 [Rules](Rules)<br>
 [Examples](Examples)
+#### [Globals](Globals)
 #### Objects
 * [Game](Game)
 * [GameObject](GameObject)
