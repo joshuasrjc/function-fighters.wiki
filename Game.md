@@ -3,11 +3,11 @@ All properties are read-only. Any changes made to them will only appear in that 
 Properties | Descriptions | Tested
 :---: | --- | :---:
 **width** | The width of the arena. [See Rules](Rules#arena)
-**height** | The height of the arena.
-**top** | The top boundary of the arena.
-**bottom** | The bottom boundary of the arena.
-**left** | The left boundary of the arena.
-**right** | The right boundary of the arena.
+**height** | The height of the arena. [See Rules](Rules#arena)
+**top** | The top boundary of the arena. [See Rules](Rules#arena)
+**bottom** | The bottom boundary of the arena. [See Rules](Rules#arena)
+**left** | The left boundary of the arena. [See Rules](Rules#arena)
+**right** | The right boundary of the arena. [See Rules](Rules#arena)
 **nTeams** | The number of teams at the beginning of the game.
 **nFightersPerTeam** | The number of fighters per team at the beginning of the game.
 **time** | The number of frames that have passed since game start. Time starts at 0.
