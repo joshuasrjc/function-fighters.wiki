@@ -16,9 +16,9 @@ Properties | Descriptions
 **rotationalVelocity** | Each object turns its rotationalVelocity every frame.
 **mass** | The mass of the object. Equal to the surface area of its circle: π r ²
 **uid** | A unique identification number.
-⚊⚊⚊⚊⚊⚊⚊⚊ | 
+⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ |  
 
 Operations | Descriptions
 :---: | ---
 obj1 == obj2 | Compares the uids of the two objects. Returns true if they are the same, otherwise returns false.
-⚊⚊⚊⚊⚊⚊⚊⚊ | 
+⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
