@@ -18,7 +18,6 @@ Properties | Descriptions | Tested
 **shootCooldown** | Cooldown is set to shootCooldown every time the fighter shoots.
 **bulletSpeed** | The initial speed of bullets shot by this fighter. [See Rules](Rules#combat)
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
-**thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement-and-turning)
 **turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement-and-turning)
 ***
 
