@@ -2,10 +2,12 @@ All properties are read-only. Any changes made to them will only appear in that 
 
 Properties | Descriptions | Tested
 :---: | --- | :---:
-**top** | The top boundary of the game world. | No
-**bottom** | The bottom boundary of the game world. | No
-**left** | The left boundary of the game world. | No
-**right** | The right boundary of the game world. | No
+**width** | The width of the arena. | No
+**height** | The height of the arena. | No
+**top** | The top boundary of the arena. | No
+**bottom** | The bottom boundary of the arena. | No
+**left** | The left boundary of the arena. | No
+**right** | The right boundary of the arena. | No
 **nTeams** | The number of teams at the beginning of the game. | No
 **nFightersPerTeam** | The number of fighters per team at the beginning of the game. | No
 **time** | The number of frames that have passed since game start. Time starts at 0. | No
