@@ -23,16 +23,16 @@ Properties | Descriptions | Tested
 
 These functions can only be called by the local fighter.
 
-Self Functions | Descriptions
-:---: | ---
-**moveForward( speed )** | 
-**moveBackward( speed )** | 
-**moveLeft( speed )** | 
-**moveRight( speed )** | 
-**moveToward( gameObject , speed )**<br>**turnToward( vector2 , speed )**<br>**turnToward( x , y , speed )** | 
-**turnLeft( speed )** | 
-**turnRight( speed )** | 
-**turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | 
+Self Functions | Descriptions | Defaults
+:---: | --- | ---
+**moveForward( speed )** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement)
+**moveBackward( speed )** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement)
+**moveLeft( speed )** | Accelerates the fighter to the left by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter to the right. [See Rules](Rules#movement)
+**moveRight( speed )** | Accelerates the fighter to the right by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter to the left. [See Rules](Rules#movement)
+**moveToward( gameObject , speed )**<br>**turnToward( vector2 , speed )**<br>**turnToward( x , y , speed )** | Accelerates the fighter toward the given object or position by the given speed. A speed between 0 and 1 should be used. [See Rules](Rules#movement)
+**turnLeft( speed )** | Rotates the fighter anti-clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the right.
+**turnRight( speed )** | Rotates the fighter clockwise by the given speed. A speed between -1 and 1 should be used. A negative speed will turn the fighter to the left.
+**turnToward( gameObject )**<br>**turnToward( vector2 )**<br>**turnToward( x, y )** | Rotates the fighter to face the given object or position.
 **shoot()** | 
 **isFacingFighter()** | 
 **isFacingAlly()** | 
