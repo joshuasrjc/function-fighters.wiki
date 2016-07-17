@@ -18,6 +18,7 @@ Properties | Descriptions
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
 **turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement-and-turning)
 
+
 These functions can only be called by the local fighter.
 
 ____________Self_Functions____________ | ____Descriptions____ | \_Defaults\_
