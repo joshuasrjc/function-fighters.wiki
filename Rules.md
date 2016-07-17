@@ -14,9 +14,9 @@ Events are optional functions that can be included in any fighter script. Each e
 
 ## Physics
 #### Movement
-Before each update is called, the acceleration and turning are each set to 0. Then, each movement functions adds to the fighters acceleration, and each turning function adds to its turning.
+First, at the beginning of each cycle, acceleration is set to **0**. Then, each movement function adds to the fighter's acceleration. Lastly, the magnitude of acceleration is clamped to be between 0 and 1, and acceleration is multiplied by thrust.
 #### Turning
-The magnitude of both acceleration and turning should be between 0 and 1 by the end of each update function, with 0 representing no movement or turning, and 1 representing thrust or turnSpeed.
+First, at the beginning of each cycle, turning is set to 0. Then, each turning function adds to the fighter's turning. Lastly, turning is clamped between -1 and 1, and multiplied by turnSpeed.
 #### Velocity
 Each cycle, during the physics step, each fighter's velocity is set based on the following:
 ```
