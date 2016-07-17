@@ -16,7 +16,7 @@ Events are optional functions that can be included in any fighter script. Each e
 #### Movement
 First, at the beginning of each cycle, **acceleration** is set to **0**. Then, each movement function adds to the fighter's **acceleration**. Lastly, the magnitude of **acceleration** is clamped to be between **0** and **1**, and **acceleration** is multiplied by **thrust**.
 #### Turning
-First, at the beginning of each cycle, turning is set to 0. Then, each turning function adds to the fighter's turning. Lastly, turning is clamped between -1 and 1, and multiplied by turnSpeed.
+First, at the beginning of each cycle, **turning** is set to **0**. Then, each turning function adds to the fighter's **turning**. Lastly, **turning** is clamped between **-1** and **1**, and multiplied by **turnSpeed**.
 #### Velocity
 Each cycle, during the physics step, each fighter's **velocity** is set based on the following:
 ```
