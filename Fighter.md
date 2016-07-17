@@ -23,7 +23,7 @@ Properties | Descriptions | Tested
 
 These functions can only be called by the local fighter.
 
-⸏⸏⸏Self⸏Functions⸏⸏⸏ | Descriptions | Defaults
+___Self_Functions___ | __Descriptions__ | _Defaults_
 :---: | --- | ---
 **moveForward( speed )<br>moveForward()** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement)
 **moveBackward( speed )<br>moveBackward()** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement)
