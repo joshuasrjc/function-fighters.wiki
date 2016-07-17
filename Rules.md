@@ -18,11 +18,11 @@ First, at the beginning of each cycle, **acceleration** is set to **0**. Then, e
 #### Turning
 First, at the beginning of each cycle, turning is set to 0. Then, each turning function adds to the fighter's turning. Lastly, turning is clamped between -1 and 1, and multiplied by turnSpeed.
 #### Velocity
-Each cycle, during the physics step, each fighter's velocity is set based on the following:
+Each cycle, during the physics step, each fighter's **velocity** is set based on the following:
 ```
 velocity = (velocity + acceleration) * maxSpeed / (maxSpeed + thrust)
 ```
-Where thrust is the maximum thrust of the fighter, not the current thrust in that cycle.
+Where **thrust** is the maximum thrust of the fighter, not the current thrust in that cycle.
 
 ## Combat
 Each fighter starts with an amount of health equal to its maxHealth. Whenever a fighter is hit by a bullet, that fighter's health is decreased by the bullet's damage. When a fighter reaches 0 health, the fighter is destroyed.
