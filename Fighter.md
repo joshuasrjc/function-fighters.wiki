@@ -8,14 +8,14 @@ Fighter has all the properties of [GameObject](GameObject), in addition to those
 
 All properties are read-only. Any changes made to them will only appear in that local instance of the script.
 
-Properties | Descriptions
-:---: | ---
-**team** | The team number of the fighter. Teams start at 0.
+Properties | Descriptions | Tested
+:---: | --- | ---
+**team** | The team number of the fighter. Teams start at 0. | No
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 0.
 **health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed. [See Rules](Rules#combat)
 **maxHealth** | The starting health of the fighter.
-**cooldown** | 
-**shootCooldown** | 
+**cooldown** | The current cooldown of the fighter.
+**shootCooldown** | Cooldown is set to shootCooldown every time the fighter shoots.
 **bulletSpeed** | The initial speed of bullets shot by this fighter. [See Rules](Rules#combat)
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
 **thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement-and-turning)
