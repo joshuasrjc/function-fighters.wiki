@@ -11,12 +11,12 @@ Properties | Descriptions
 **team** | The team number of the fighter. Teams start at 1.
 **id** | Each fighter has an identifying number that is unique to its team. ID's start at 1.
 **health** | The current health of the fighter. This is decreased whenever it takes damage. When its health reaches 0, the fighter is destroyed. [See Rules](Rules#combat)
-**maxHealth** | The starting health of the fighter.
+**maxHealth** | The starting health of the fighter. [See Rules](Rules#combat)
 **cooldown** | The current cooldown of the fighter.
-**shootCooldown** | Cooldown is set to shootCooldown every time the fighter shoots.
+**shootCooldown** | Cooldown is set to shootCooldown every time the fighter shoots. [See Rules](Rules#combat)
 **bulletSpeed** | The initial speed of bullets shot by this fighter. [See Rules](Rules#combat)
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
-**turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement-and-turning)
+**turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement)
 
 <br>
 These functions can only be called by the local fighter. For movement and turning functions, speed is optional. If omitted, speed defaults to 1.
