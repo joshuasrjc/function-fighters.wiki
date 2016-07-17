@@ -21,7 +21,7 @@ Properties | Descriptions
 <br>
 These functions can only be called by the local fighter. For movement and turning functions, speed is optional. If omitted, speed defaults to 1.
 
-Self_Functions | Descriptions
+Self Functions | Descriptions
 :---: | --- | ---
 **moveForward()<br>moveForward( speed )** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement)
 **moveBackward()<br>moveBackward( speed )** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement)
