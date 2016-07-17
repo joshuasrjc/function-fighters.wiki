@@ -10,6 +10,7 @@ Properties | Descriptions
 **radius** | The radius of the circle used for collisions.
 **position** | A 2D [vector](Vector2). The center of the object within the game world.
 **velocity** | A 2D [vector](Vector2). Each object moves its velocity every frame.
+**thrust** | The amount this fighter can accelerate in one frame. [See Rules](Rules#movement)
 **rotation** | The rotation of the object in radians.
 **rotationalVelocity** | Each object turns its rotationalVelocity every frame.
 **mass** | The mass of the object. Equal to the surface area of its circle: π r ²
