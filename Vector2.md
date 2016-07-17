@@ -11,4 +11,8 @@ Properties | Descriptions
 
 Operations | Descriptions
 :---: | ---
-v + u | Results in Vector2.new
+v == u | Results in true if v.x == u.x and v.y == u.y
+v + u | Results in Vector2.new( v.x + u.x , v.y + u.y )
+v - u | Results in Vector2.new( v.x - u.x , v.y - u.y )
+v * a | Results in Vector2.new( v.x * a , v.y * a )
+v / a | Results in Vector2.new( v.x / a , v.y / a )
