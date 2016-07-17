@@ -2,7 +2,7 @@ All properties are read-only. Any changes made to them will only appear in that 
 
 Properties | Descriptions | Tested
 :---: | --- | :---:
-**width** | The width of the arena. | 
+**width** | The width of the arena. | [See Rules](Rules#arena)
 **height** | The height of the arena. | 
 **top** | The top boundary of the arena. | 
 **bottom** | The bottom boundary of the arena. | 
