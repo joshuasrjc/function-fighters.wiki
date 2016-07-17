@@ -23,7 +23,7 @@ Properties | Descriptions | Tested
 
 These functions can only be called by the local fighter.
 
-____Self_Functions____ | __Descriptions__ | _Defaults_
+______Self_Functions______ | __Descriptions__ | _Defaults_
 :---: | --- | ---
 **moveForward( speed )<br>moveForward()** | Accelerates the fighter forward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter backward. [See Rules](Rules#movement)
 **moveBackward( speed )<br>moveBackward()** | Accelerates the fighter backward by the given speed. A speed between -1 and 1 should be used. A negative speed will move the fighter forward. [See Rules](Rules#movement)
@@ -37,7 +37,6 @@ ____Self_Functions____ | __Descriptions__ | _Defaults_
 **isFacingFighter()** | 
 **isFacingAlly()** | 
 **isFacingEnemy()** | 
-————————————————— | 
 ***
 
 Ally Functions | Descriptions
