@@ -19,7 +19,7 @@ Properties | Descriptions
 **turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement)
 
 Functions | Descriptions
---- | ---
+:---: | ---
 **isFacing( gameObject )** | Returns true if the fighter is looking directly at the given gameObject.
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ |
 
