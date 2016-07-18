@@ -12,7 +12,7 @@ Properties | Descriptions
 **velocity** | A 2D [vector](Vector2). Each object moves its velocity every frame.
 **speed** | The current speed of the object. The magnitude of its velocity.
 **thrust** | The amount this object can accelerate in one frame. [See Rules](Rules#movement)
-**maxSpeed** | The maximum speed of the object. [See Rules](Rules#movement)
+**maxSpeed** | The maximum speed of the object. [See Rules](Rules#velocity)
 **rotation** | The rotation of the object in radians.
 **mass** | The mass of the object. Equal to the surface area of its circle: π r ²
 **uid** | A unique identification number.
