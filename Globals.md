@@ -1,7 +1,7 @@
 Objects | Descriptions
 --- | ---
 **game** | A global reference to the game object. [See Game](Game)
-**self** | A global reference to the local fighter. [See Fighter](Fighter)
+**this** | A global reference to the local fighter. [See Fighter](Fighter)
 
 Functions | Descriptions
 --- | ---
