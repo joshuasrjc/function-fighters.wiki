@@ -18,6 +18,10 @@ Properties | Descriptions
 **bulletDamage** | The damage of bullets shot by this fighter. [See Rules](Rules#combat)
 **turnSpeed** | The amount this fighter can turn in one frame. [See Rules](Rules#movement)
 
+Functions | Descriptions
+--- | ---
+**isFacing( gameObject )** | Returns true if the fighter is looking directly at the given gameObject.
+
 <br>
 These functions can only be called by the local fighter. For movement and turning functions, speed is optional. If omitted, speed defaults to 1.
 
