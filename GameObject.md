@@ -20,5 +20,5 @@ Properties | Descriptions
 
 Operations | Descriptions
 :---: | ---
-obj1 == obj2 | Compares the uids of the two objects. Returns true if they are the same, otherwise returns false.
+obj1 == obj2 | Compares the uids of the two objects. Evaluates to true if they are the same.
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
