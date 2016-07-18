@@ -20,7 +20,7 @@ Properties | Descriptions
 
 Functions | Descriptions
 :---: | ---
-**isFacing( gameObject )** | Returns true if the fighter is looking directly at the given gameObject.
+**isFacing( gameObject )<br>isFacing( gameObject , tolerance ) | Returns true if the fighter is looking at the given gameObject.
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ |
 
 <br>
