@@ -1,6 +1,7 @@
 # Version 2
 Constants | Values
 --- | ---
+Cycles per Second | 50
 Game.width | 1000
 Game.height | 500
 Game.top | -250
