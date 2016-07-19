@@ -2,6 +2,7 @@
 [Rules](Rules)<br>
 [Examples](Examples)
 #### [Globals](Globals)
+[Constants](Constants)
 #### Tables
 * [Game](Game)
 * [GameObject](GameObject)
