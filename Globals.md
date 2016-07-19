@@ -11,7 +11,7 @@ Functions | Descriptions
 Events | Descriptions
 --- | ---
 **update()** | This event is called every cycle, after every other event has been called.
-**recieveMessage( arg1, arg2, ... )** | See [Fighter.sendMessage()](Fighter)
+**recieveMessage( arg1, arg2, ... )** | See [Fighter.sendMessage()](Fighter#ally-functions)
 **onHit( damage )** | This event is called when the local fighter takes damage.<br>**damage**: The amount of damage taken.
 **onFighterShotBullet( fighter )** | This event is called whenever another fighter shoots a bullet.<br>**fighter**: The fighter that shot.
 **onFighterDestroyed( fighter )** | This event is called whenever a fighter is destroyed.<br>**fighter**: The fighter that was destroyed.
