@@ -1,7 +1,8 @@
-Objects | Descriptions
+Tables | Descriptions
 --- | ---
 **game** | A reference to the Game table. [See Game](Game)
 **this** | A reference to the local fighter. [See Fighter](Fighter)
+**Vector2** | Used to construct vectors with Vector2.new( x , y ). [See Vector2](Vector2)
 
 Functions | Descriptions
 --- | ---
