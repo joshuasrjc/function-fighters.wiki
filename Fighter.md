@@ -44,5 +44,5 @@ This Functions | Descriptions
 
 Ally Functions | Descriptions
 :---: | ---
-**sendMessage( arg1, arg2, ... )** | Use this function to send a message to an ally. This will trigger a recieveMessage event in the next cycle. You can pass any number of arguments of any type.
+**sendMessage( arg1, arg2, ... )** | Use this function to send a message to an ally. This will trigger a recieveMessage event in the next cycle. You can pass any number of arguments of any type. (#sendmessage)
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
