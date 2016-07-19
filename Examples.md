@@ -1,57 +1,95 @@
 ### straifer.lua
-Strafer locks onto the closest enemy, then moves left and right while shooting.
+Straifer locks onto the closest enemy, then moves left and right while shooting.
 ```lua
 function update()
-
-	-- Straife back and forth --
-	if game.time % 100 < 50 then
-		self.moveRight()
-	else
-		self.moveLeft()
-	end
 	
-	-- Move forward slowly --
-	self.moveForward(0.2)
-	
-	-- Find the closest enemy and turn toward it, if one exists --
 	local enemy = game.findClosestEnemy()
-	if enemy ~= nil then
-		self.turnToward(enemy)
-	end
+	if enemy != nil then
 	
-	-- Shoot, if the fighter is facing an enemy --
-	if self.isFacingEnemy() then
-		self.shoot()
+		if game.time % 150 < 75 then
+			this.moveLeft()
+		else
+			this.moveRight()
+		end
+		
+		this.turnToward(enemy)
+		if this.isFacingEnemy() then
+			this.moveForward(.2)
+			this.shoot()
+		end
+		
 	end
 	
 end
 ```
 ### charger.lua
-Charger locks onto the weakest enemy, then rushes toward it.
+Charger locks onto the weakest enemy, then rushes toward it while moving left and right.
 ```lua
 function update()
-
-	-- Find the weakest enemy --
-	local enemy = game.findWeakestEnemy()
-	if enemy ~= nil then
 	
-		-- Turn toward it --
-		self.turnToward(enemy)
-		
-		-- Get the distance between self and enemy --
-		local distance = game.getDistanceTo(enemy)
-		
-		-- If the distance is above 100, move forward --
-		-- If it's less than 50, move backward --
-		if distance > 100 then
-			self.moveForward()
-		elseif distance < 50 then
-			self.moveBackward()
+	local enemy = game.findWeakestEnemy()
+	if enemy != nil then
+	
+		if game.time % 100 < 50 then
+			this.moveLeft()
+		else
+			this.moveRight()
 		end
 	
-		-- If the fighter is facing and enemy, shoot --
-		if self.isFacingEnemy() then
-			self.shoot()
+		this.turnToward(enemy)
+		
+		local dist = game.getDistanceTo(enemy)
+		if dist > 100 then
+			this.moveForward()
+		else
+			this.moveBackward()
+		end
+		
+		if this.isFacing(enemy) then
+			this.shoot()
+		end
+		
+	end
+end
+```
+### aimer.lua
+Aimer doesn't shoot directly at its target, but rather where it thinks the target will be when the bullet lands. Aimer also attempts to dodge bullets after they're shot at it.
+```lua
+local dodge = 0
+
+function update()
+	
+	local enemy = game.findClosestEnemy()
+	if enemy != nil then
+		
+		local pos = enemy.position
+		local vel = enemy.velocity
+		local dist = game.getDistanceTo(enemy)
+		
+		vel = vel * dist / this.bulletSpeed
+		pos = pos + vel
+		
+		this.turnToward(pos)
+		this.shoot()
+		
+		if dodge < 0 then
+			dodge = dodge + 1
+			this.moveLeft()
+		elseif dodge > 0 then
+			dodge = dodge - 1
+			this.moveRight()
+		end
+		
+	end
+		
+end
+			
+function onFighterShotBullet(fighter)
+	if fighter.isFacing(this) then
+		if game.time % 100 < 50 then
+			dodge = 25
+		else
+			dodge = -25
 		end
 	end
 end
