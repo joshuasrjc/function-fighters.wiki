@@ -16,3 +16,8 @@ Events | Descriptions
 **onFighterShotBullet( fighter )** | This event is called whenever another fighter shoots a bullet.<br>**fighter**: The fighter that shot.
 **onFighterDestroyed( fighter )** | This event is called whenever a fighter is destroyed.<br>**fighter**: The fighter that was destroyed.
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
+
+Removed | Descriptions
+--- | ---
+os | The os library and its functions have been removed.
+math.random()<br>math.randomseed() | These two random functions are removed, and cannot be called.
