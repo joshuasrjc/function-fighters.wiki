@@ -10,6 +10,7 @@ Properties | Descriptions
 **right** | The right boundary of the arena. [See Rules](Rules#arena)
 **nTeams** | The number of teams at the beginning of the game.
 **nFightersPerTeam** | The number of fighters per team at the beginning of the game.
+**stalemateTimer** | The number of frames before the game ends in a stalemate.
 **time** | The number of frames that have passed since game start. Time starts at 0.
 ⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊⚊ | 
 ***
